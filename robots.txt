@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://baithak-coffee-and-chai-room-2ysvju.freebuff.site/sitemap.xml
